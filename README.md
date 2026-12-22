@@ -56,57 +56,37 @@ I build **production AI systems** that balance **accuracy, latency, and cost** �
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 Medical LLM</h3>
-      <p><b>Cost-Efficient 4-Bit SLM Fine-Tuning</b></p>
-      <p>End-to-end instruction fine-tuning of <b>Llama 3.2-1B-Instruct</b> with 4-bit quantization, Unsloth, LoRA (<code>r=16, α=16</code>), TRL <code>SFTTrainer</code>, and 8-bit AdamW across 4,428 train / 492 test JSONL samples with confusion-matrix diagnostics.</p>
-      <p><b>Impact:</b> Training loss <code>3.197 → 0.067</code> in <code>~4 min</code> (300 steps)</p>
-      <p>
-        <a href="https://github.com/pieby2/medical-llm"><img src="https://img.shields.io/badge/GitHub-pieby2%2Fmedical--llm-181717?style=flat-square&logo=github" alt="Repo" /></a>
-      </p>
-      <sub>PyTorch • Hugging Face • Unsloth • LoRA • TRL • PEFT</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧭 Talent Market Scout</h3>
-      <p><b>Human-in-the-Loop LangGraph Agent</b></p>
-      <p>Turns hiring briefs into evidence-backed market reports covering demand, disclosed compensation (median &amp; IQR), canonicalized skills, and full audit trails—cleanly splitting LLM reasoning from deterministic Python computation.</p>
-      <p>
-        <a href="https://github.com/pieby2/cio"><img src="https://img.shields.io/badge/GitHub-pieby2%2Fcio-181717?style=flat-square&logo=github" alt="Repo" /></a>
-      </p>
-      <sub>Python • LangGraph • LangChain • Pydantic • Structured Output</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>⚡ LogicBoard</h3>
       <p><b>Browser-Based Embedded AI Workbench</b></p>
       <p>Visual node-based Finite State Machine editor for designing, simulating, and generating firmware (C++, Python, Rust, Verilog) for MCUs and FPGAs via a multi-agent AI pair-programming architecture.</p>
       <p>
-        <a href="https://logic-board.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel" alt="Live Demo" /></a>
+        <a href="https://logic-board.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel" alt="Live Demo" /></a>&nbsp;
         <a href="https://github.com/pieby2/LogicBoard"><img src="https://img.shields.io/badge/GitHub-pieby2%2FLogicBoard-181717?style=flat-square&logo=github" alt="Repo" /></a>
       </p>
       <sub>TypeScript • Multi-Agent AI • FSM • Embedded Codegen</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🔬 Vision-Mamba CT-MRI Fusion</h3>
-      <p><b>Unsupervised Medical Image Fusion (INCSTIC 2025)</b></p>
-      <p>Multi-scale, dual-encoder architecture using Vision-Mamba (state-space model) encoders for artifact-free CT-MRI reconstruction. Companion research accepted at <b>INCSTIC 2025</b>.</p>
+      <h3>🏎️ F1 Race Predictor</h3>
+      <p><b>Formula 1 Race Forecasting &amp; MLOps</b></p>
+      <p>Ingests historical lap times, qualifying results, sprint data, circuit features, and weather data across multiple sources. Trained gradient boosting ensembles for podium classification and finishing position prediction, deployed on AWS EKS.</p>
+      <p><b>Impact:</b> <code>170+</code> engineered features • walk-forward cross-validation (no temporal leakage)</p>
       <p>
-        <a href="https://github.com/pieby2/Image_Fusion"><img src="https://img.shields.io/badge/GitHub-pieby2%2FImage__Fusion-181717?style=flat-square&logo=github" alt="Repo" /></a>
+        <a href="https://github.com/pieby2/F1"><img src="https://img.shields.io/badge/GitHub-pieby2%2FF1-181717?style=flat-square&logo=github" alt="Repo" /></a>
       </p>
-      <sub>PyTorch • Vision-Mamba • Log-Gabor • Wavelets</sub>
+      <sub>FastAPI • scikit-learn • FastF1 • React • Docker • AWS EKS</sub>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>More Selected Builds</b> (Memora, ProofDrift, F1 Race Predictor)</summary>
+<summary><b>More Selected Builds</b> (Vision-Mamba CT-MRI Fusion, Memora, ProofDrift)</summary>
 <br />
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Vision-Mamba CT-MRI Fusion** | Unsupervised dual-encoder medical image fusion (INCSTIC 2025 research) | PyTorch, Vision-Mamba, Wavelets | [GitHub](https://github.com/pieby2/Image_Fusion) |
 | **Memora (`CM`)** | AI PDF-to-flashcard engine with OCR fallback, spaced repetition, and analytics | FastAPI, React, PostgreSQL, Redis, Groq | [Live Demo](https://memora-pied.vercel.app) · [GitHub](https://github.com/pieby2/CM) |
 | **ProofDrift (`gates`)** | Verifies Jira ticket history to prevent stale QA sign-offs after reopened tasks | TypeScript, Workflow Guardrails | [GitHub](https://github.com/pieby2/gates) |
-| **F1 Race Predictor** | Gradient boosting ensembles over `170+` features with walk-forward CV & EKS deploy | FastAPI, scikit-learn, FastF1, Docker, AWS | [GitHub](https://github.com/pieby2/F1) |
 
 </details>
 
