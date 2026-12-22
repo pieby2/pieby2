@@ -1,22 +1,14 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:312E81&height=190&section=header&text=Prakhar%20Pragyan%20Chaubey&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=AI%2FML%20Engineer%20%E2%80%A2%20Agentic%20LLMs%20%26%20RAG%20%E2%80%A2%20Streaming%20ASR%20%26%20Edge%20ML&descSize=16&descAlignY=60&descColor=CBD5E1&animation=fadeIn" width="100%" alt="Prakhar Pragyan Chaubey Banner" />
+<img src="./assets/header.svg" width="100%" alt="Prakhar Pragyan Chaubey — AI/ML Engineer" />
 
 <!-- Quick Action Badges -->
 <p>
-  <a href="./Prakhar_Pragyan_Chaubey_Resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-Download_PDF-4F46E5?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download Resume" />
-  </a>
-  <a href="https://linkedin.com/in/prakhar-b045b91ab">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:prakharpragyan1000@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://piebytwo-maft.hf.space">
-    <img src="https://img.shields.io/badge/Live_Demo-AlphaSense_AI-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000000" alt="AlphaSense AI Demo" />
-  </a>
+  <a href="./Prakhar_Pragyan_Chaubey_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download_PDF-4F46E5?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download Resume" /></a>&nbsp;
+  <a href="https://linkedin.com/in/prakhar-b045b91ab"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:prakharpragyan1000@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://piebytwo-maft.hf.space"><img src="https://img.shields.io/badge/Live_Demo-AlphaSense_AI-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000000" alt="AlphaSense AI Demo" /></a>
 </p>
 
 <p>
@@ -202,6 +194,6 @@ I build **production AI systems** that balance **accuracy, latency, and cost** �
 <br /><br />
 <sub>📄 <a href="./Prakhar_Pragyan_Chaubey_Resume.pdf"><b>View full Resume (PDF)</b></a> &nbsp;•&nbsp; Always happy to chat about applied AI, ML systems, and interesting engineering problems.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:1E293B,100:0F172A&height=100&section=footer" width="100%" alt="Footer" />
+<img src="./assets/footer.svg" width="100%" alt="Footer" />
 
 </div>
